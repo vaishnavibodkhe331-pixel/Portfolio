@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<title>Your Name | Portfolio</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  
+  body { font-family: 'Segoe UI', Arial, sans-serif; background: #f8f7f4; color: #303030; line-height: 1.7; }
+  a { color: inherit; text-decoration: none; }
+
+  header { position: sticky; top: 0; background: #f8f7f4; border-bottom: 1px solid #e8e5df; }
+  nav { padding: 20px 7%; display: flex; align-items: center; flex-wrap: wrap; gap: 12px; }
+  .logo { font-size: 25px; font-weight: 700; }
+  .logo span, .accent { color: #a58b6b; }
+  nav ul { display: flex; flex-wrap: wrap; gap: 20px; list-style: none; font-size: 13px; margin-left: auto; }
+  nav ul a { color: #444; transition: 0.3s; }
+  nav ul a:hover, nav ul a:focus { color: #a58b6b; }
+
+  section { padding: 90px 10%; }
+  .alternate { background: #eeece6; }
+  h2 { font-size: 36px; text-align: center; margin-bottom: 50px; }
+  h2 small { display: block; font-size: 12px; letter-spacing: 3px; color: #a58b6b; margin-bottom: 4px; }
+
+  .hero { min-height: 85vh; background: #eeece6; display: flex; align-items: center; justify-content: space-between; gap: 50px; padding: 70px 12%; }
+  .intro { color: #a58b6b; font-size: 13px; font-weight: bold; letter-spacing: 3px; margin-bottom: 20px; }
+  .hero h1 { font-size: clamp(36px, 5vw, 52px); line-height: 1.2; margin-bottom: 15px; }
+  .hero h3 { font-size: 24px; font-weight: 400; color: #555; margin-bottom: 20px; }
+  .hero p.text { color: #666; max-width: 540px; margin-bottom: 30px; }
+  .btn { display: inline-block; background: #343434; color: white; padding: 12px 28px; border-radius: 4px; margin: 0 8px 8px 0; transition: 0.3s; }
+  .btn:hover, .btn:focus { background: #a58b6b; }
+
+  /* To add a photo, replace YN with: <img src="photo.jpg" alt="Your Name"> */
+  .photo { width: 320px; height: 380px; flex-shrink: 0; background: #f8f7f4; border: 5px solid white; border-radius: 8px; display: flex; align-items: center; justify-content: center; font-size: 64px; font-weight: 700; color: #a58b6b; overflow: hidden; }
+  .photo img { width: 100%; height: 100%; object-fit: cover; }
+
+  .center { max-width: 850px; margin: auto; text-align: center; color: #666; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 25px; }
+  .card { background: white; border: 1px solid #e8e5df; border-radius: 7px; padding: 30px; transition: 0.3s; }
+  .card:hover { transform: translateY(-5px); border-color: #a58b6b; }
+  .card p { color: #777; font-size: 14px; }
+  .tag { display: inline-block; margin-top: 14px; font-size: 13px; font-weight: bold; color: #a58b6b; }
+  .education { max-width: 650px; margin: 0 auto 20px; border-left: 4px solid #a58b6b; }
+  .education:hover { border-left-color: #a58b6b; }
+
+  footer { background: #303030; color: #ddd; text-align: center; padding: 25px; font-size: 13px; }
+
+  @media (max-width: 768px) {
+    header { position: static; }
+    html { scroll-padding-top: 0; }
+    nav { flex-direction: column; }
+    nav ul { justify-content: right; gap: 12px; }
+    .hero { flex-direction: column-reverse; justify-content: center; text-align: center; padding: 60px 7%; }
+    .photo { width: 240px; height: 280px; }
+    section { padding: 65px 7%; }
+    h2 { font-size: 29px; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <nav>
+    <a href="#home" class="logo">Vaishnavi Bodkhe<span>.</span></a>
+    <ul align="right">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#certificates">Certificates</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<section id="home" class="hero">
+  <div>
+    <p class="intro">HELLO, WELCOME TO MY PORTFOLIO</p>
+    <h1>Hi, I'm <span class="accent">Vaishnavi</span></h1>
+    <h3>AI & Data Science Student</h3>
+    <p class="text">I am a second-year undergraduate student passionate about technology, programming and exploring the possibilities of Artificial Intelligence and Data Science.</p>
+    <a href="#projects" class="btn">View My Work</a>
+    <a href="#contact" class="btn">Contact Me</a>
+  </div>
+  <div class="photo"><img src="./images/WhatsApp Image 2026-12-23 at 12.01.45 PM.jpeg"></div>
+</section>
+
+<section id="about">
+  <h2><small>GET TO KNOW ME</small>About Me</h2>
+  <p class="center">I am a 2nd year student studying AI & DS at MET. I am interested in learing data science. I enjoy learning new technologies and I'm looking for projects and internships to gain practical experience.</p>
+</section>
+
+<section id="education" class="alternate">
+  <h2><small>MY ACADEMIC JOURNEY</small>Education</h2>
+  <div class="card education">
+    <span class="tag">2026 -2027</span>
+    <h3>BE 2nd</h3>
+    <p>Met Intitute of Engineering</p>
+  </div>
+  <div class="card education">
+    <span class="tag">2025</span>
+    <h3>Higher Secondary (12th)</h3>
+    <p>Matoshri junior College</p>
+  </div>
+</section>
+
+<section id="skills">
+  <h2><small>WHAT I AM LEARNING</small>Technical Skills</h2>
+  <div class="grid">
+    <div class="card"><h3>HTML</h3><p>Web Structure</p></div>
+    <div class="card"><h3>CSS</h3><p>Web Styling</p></div>
+    <div class="card"><h3>Python</h3><p>Data Handling</p></div>
+  </div>
+</section>
+
+<section id="projects" class="alternate">
+  <h2><small>MY WORK</small>Projects</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>Portfolio Website</h3>
+      <p>A responsive website showing my education, skills and work.</p>
+      <span class="tag">HTML | CSS</span>
+    </div>
+    <div class="card">
+      <h3>Semiconductor Data</h3>
+      <p>Capstone Semiconductor making data project about data handling.</p>
+      <span class="tag">Python</span>
+    </div>
+    <div class="card">
+      <h3>Body Measurement Comparison</h3>
+      <p>Comparison of meaurements from large Datasets of Male & Female body-measurements.</p>
+      <span class="tag">Pandas, Numpy, Matplotlib</span>
+    </div>
+  </div>
+</section>
+
+<section id="certificates">
+  <h2><small>MY ACHIEVEMENTS</small>Certificates</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>Corizo  Training & Internship in Data Science</h3>
+      <img src="./images/WhatsApp Image 2026-12-23 at 1.51.02 AM.jpeg" width="30%">
+      <p>Issued by Corizo</p>
+      <span class="tag">June-July 2026</span>
+    </div>
+    <div class="card">
+      <h3 >NPTEL Certification in AI</h3>
+      <img  src="./images/WhatsApp Image 2026-12-23 at 1.37.18 AM.jpeg" width="30%" >
+      <p>Issued by SkillIndia</p>
+      <span class="tag">Jul-Oct 2026</span>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="alternate">
+  <h2><small>LET'S CONNECT</small>Contact Me</h2>
+  <div class="center">
+    <a href="mailto:vaishnavibodkh331@gmail.com" class="btn">Email</a>
+    <a href="https://github.com/vaishnavibodkhe331-pixel" class="btn" target="_blank" rel="noopener">GitHub</a>
+    <a href="https://www.linkedin.com/in/vaishnavi-bodkhe-8157b4367/" class="btn" target="_blank" rel="noopener">LinkedIn</a>
+  </div>
+</section>
+
+<footer>© 2026 Vaishnavi Bodkhe. All Rights Reserved.</footer>
+
+</body>
+</html>
